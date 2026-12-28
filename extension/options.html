@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeetCode Pusher settings</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+  <main class="options">
+    <h1>LeetCode Pusher</h1>
+    <p class="muted">Every accepted submission goes to a GitHub repo you own.</p>
+
+    <div class="connected" id="connected" hidden>
+      <p>Pushing to <a id="repo-link" target="_blank" rel="noopener"></a> <span id="visibility" class="muted"></span></p>
+    </div>
+
+    <section>
+      <h2>Get set up</h2>
+      <ol>
+        <li><a target="_blank" rel="noopener" href="https://github.com/new?name=my-leetcode-solutions&description=My+LeetCode+solutions&visibility=private">Create the repo on GitHub</a>. Skip this if you already have one.</li>
+        <li><a target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new?name=LeetCode+Pusher&description=Lets+the+LeetCode+Pusher+extension+commit+solutions&contents=write&expires_in=366">Create a GitHub token</a>. Under "Repository access", choose "Only select repositories" and pick that repo.</li>
+        <li>Paste the token here and connect.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>GitHub connection</h2>
+      <form id="form">
+        <div class="field">
+          <label for="token">GitHub token</label>
+          <input type="password" id="token" autocomplete="off" spellcheck="false" aria-describedby="token-help">
+          <span class="muted" id="token-help">Stored only in this browser, and sent only to GitHub.</span>
+        </div>
+        <div class="field">
+          <label for="repo">Repo</label>
+          <input type="text" id="repo" value="my-leetcode-solutions" spellcheck="false" required aria-describedby="repo-help">
+          <span class="muted" id="repo-help">A repo name, or owner/repo. GitHub does not allow spaces.</span>
+        </div>
+        <label class="check"><input type="checkbox" id="create"> <span>Create the repo if it is missing (needs a token that can create repos)</span></label>
+        <label class="check" id="private-row" hidden><input type="checkbox" id="private" checked> <span>Make the new repo private</span></label>
+        <p id="message" role="status"></p>
+        <div class="row">
+          <button class="primary" id="connect">Connect</button>
+          <button type="button" id="disconnect" hidden>Disconnect</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>What gets pushed</h2>
+      <label class="check"><input type="checkbox" data-pref="autoPush"> <span>Push automatically when a submission is accepted</span></label>
+      <label class="check"><input type="checkbox" data-pref="includeStatement"> <span>Include the full problem statement</span></label>
+      <label class="check"><input type="checkbox" data-pref="includeCommunity"> <span>Include a top-voted community solution, with credit to its author</span></label>
+      <p class="muted">Problem statements and community posts belong to LeetCode and their authors. If your repo is public, consider turning those two off.</p>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

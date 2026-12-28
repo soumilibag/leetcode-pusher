@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LeetCode Pusher</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <h1>LeetCode Pusher</h1>
+  <p id="summary" class="muted"></p>
+  <label class="check" id="auto-row"><input type="checkbox" id="auto"> <span>Push accepted submissions automatically</span></label>
+  <div id="waiting" hidden>
+    <h2>Waiting to be pushed</h2>
+    <ul id="pending"></ul>
+  </div>
+  <button class="primary" id="push" hidden>Push my latest accepted solution</button>
+  <p id="message" role="status" hidden></p>
+  <footer><button id="settings">Settings</button></footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
