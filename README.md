@@ -1,6 +1,24 @@
+<div align="center">
+
+<img src="extension/icons/icon-128.png" width="88" alt="">
+
 # LeetCode Pusher
 
+**Solve it on LeetCode. Find it on GitHub.**
+
 A Chrome extension that commits each accepted LeetCode submission to a GitHub repo you own.
+
+![Chrome extension](https://img.shields.io/badge/Chrome-extension-1a7f37)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-1a7f37)
+![No dependencies](https://img.shields.io/badge/dependencies-none-1a7f37)
+
+<img src="docs/demo.gif" width="800" alt="A solution is submitted and accepted, a panel says it was pushed to GitHub, remarks are typed and saved, and the finished problem page is shown.">
+
+<sub>Recorded with the real extension on a demo page with sample data.</sub>
+
+</div>
+
+## What you get
 
 Each problem gets one page with:
 
@@ -8,6 +26,10 @@ Each problem gets one page with:
 - your solution, with its runtime and memory
 - a top-voted community solution in the same language, with a link and credit to its author
 - your remarks
+
+| A page for each problem | Your own repo, your own token |
+| :---: | :---: |
+| <img src="docs/problem-page.png" width="400" alt="A problem page with the statement, my solution, a community solution and remarks"> | <img src="docs/settings.png" width="400" alt="The settings page, connected to a GitHub repo"> |
 
 The repo's main README becomes an index of everything you have solved.
 
@@ -49,3 +71,7 @@ Contest submissions are not pushed. After the contest, open the problem and push
 ## Develop
 
 No build step and no dependencies. Edit the files, then click reload on `chrome://extensions`. Run the tests with `npm test` (Node 22 or newer).
+
+---
+
+Not affiliated with LeetCode or GitHub.
